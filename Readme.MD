@@ -1,7 +1,6 @@
 # 📊 Demand Forecast Dashboard — Sunrise Supermarket
 
-**IT2021 AIML Project | Group 2026-Y2-S2-KU-AI-02**  
-**Developer:** Rathnayake R.M.H.T — Demand Forecast Dashboard & Model Training
+
 
 ---
 
@@ -139,17 +138,3 @@ git push origin feature/demand-forecast
 
 ---
 
-## Current Status (Progress 2)
-
-- [x] Dashboard UI with forecast, historical, and data tabs
-- [x] Mock ML model with XGBoost/RF interface ready
-- [x] Supabase integration (read/write)
-- [x] Weather API integration (Kandy)
-- [x] Input validation & error handling
-- [x] Unit tests
-- [ ] Real XGBoost/RF model training (Progress 3)
-- [ ] Live client sales data integration
-
----
-
-*Progress 2 | IT2021 AIML Project | SLIIT*
